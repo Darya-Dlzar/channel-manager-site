@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Channel Manager</title>
+<meta name="description" content="Channel Manager is a private tool for looking after one owner's own TV channel servers.">
+<style>
+  :root { color-scheme: light dark; --text: #1d2327; --muted: #5b6770; --line: #dde3e8; --accent: #0b7a75; --bg: #f7f9fa; --panel: #fff; }
+  @media (prefers-color-scheme: dark) { :root { --text: #e6eaed; --muted: #9aa6af; --line: #2c3439; --accent: #4fc3bb; --bg: #15191c; --panel: #1c2226; } }
+  * { box-sizing: border-box; }
+  body { margin: 0; font: 16px/1.6 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; background: var(--bg); color: var(--text); }
+  main { max-width: 720px; margin: 0 auto; padding: 48px 20px 64px; }
+  h1 { font-size: 30px; margin: 0 0 4px; }
+  h2 { font-size: 19px; margin: 32px 0 8px; }
+  p, li { color: var(--text); }
+  .sub { color: var(--muted); margin: 0 0 28px; }
+  .card { background: var(--panel); border: 1px solid var(--line); border-radius: 10px; padding: 18px 20px; }
+  a { color: var(--accent); }
+  footer { margin-top: 40px; color: var(--muted); font-size: 14px; border-top: 1px solid var(--line); padding-top: 16px; }
+</style>
+</head>
+<body>
+<main>
+  <h1>Channel Manager</h1>
+  <p class="sub">A private tool for looking after one owner's own TV channel servers.</p>
+
+  <div class="card">
+    <p>Channel Manager watches the owner's own streaming servers and satellite receiver: which channels are on air, what broke, and how to fix it. It runs on the owner's own computer and is used only by the owner and their team. It is not a public service and has no sign-up.</p>
+  </div>
+
+  <h2>Google Drive</h2>
+  <p>When the owner connects their Google account, Channel Manager saves two kinds of files into a folder of the owner's own Google Drive:</p>
+  <ul>
+    <li>its <strong>daily reports</strong> (short text files), and</li>
+    <li>its <strong>backups</strong>, encrypted with a password only the owner knows.</li>
+  </ul>
+  <p>It asks Google only for the permission to use the files it creates itself (<code>drive.file</code>). It cannot see or change any other file in the Drive. Read the <a href="privacy.html">privacy policy</a>.</p>
+
+  <footer>
+    Contact: <a href="https://github.com/Darya-Dlzar">the owner on GitHub</a> · <a href="privacy.html">Privacy policy</a>
+  </footer>
+</main>
+</body>
+</html>

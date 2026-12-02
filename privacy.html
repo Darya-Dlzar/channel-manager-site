@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Privacy policy — Channel Manager</title>
+<style>
+  :root { color-scheme: light dark; --text: #1d2327; --muted: #5b6770; --line: #dde3e8; --accent: #0b7a75; --bg: #f7f9fa; --panel: #fff; }
+  @media (prefers-color-scheme: dark) { :root { --text: #e6eaed; --muted: #9aa6af; --line: #2c3439; --accent: #4fc3bb; --bg: #15191c; --panel: #1c2226; } }
+  * { box-sizing: border-box; }
+  body { margin: 0; font: 16px/1.6 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; background: var(--bg); color: var(--text); }
+  main { max-width: 720px; margin: 0 auto; padding: 48px 20px 64px; }
+  h1 { font-size: 28px; margin: 0 0 4px; }
+  h2 { font-size: 18px; margin: 28px 0 6px; }
+  .sub { color: var(--muted); margin: 0 0 24px; }
+  a { color: var(--accent); }
+  footer { margin-top: 40px; color: var(--muted); font-size: 14px; border-top: 1px solid var(--line); padding-top: 16px; }
+</style>
+</head>
+<body>
+<main>
+  <h1>Privacy policy</h1>
+  <p class="sub">Channel Manager · effective 2 December 2026</p>
+
+  <h2>Who uses it</h2>
+  <p>Channel Manager is a private tool. It runs on its owner's own computer and is used only by the owner and their team to look after the owner's own TV channel servers. It is not offered to the public.</p>
+
+  <h2>What it does with Google</h2>
+  <p>If the owner connects a Google account, Channel Manager uses Google Drive with the permission <code>https://www.googleapis.com/auth/drive.file</code>. With it, Channel Manager can only create, read and delete the files it made itself. It cannot see, open or change any other file in that Drive.</p>
+  <p>It saves into a folder of the owner's Drive:</p>
+  <ul>
+    <li><strong>daily reports</strong>: counts and names of the owner's TV channels and servers, and</li>
+    <li><strong>backups</strong> of its own settings and data, encrypted (AES-256) with a password that only the owner knows.</li>
+  </ul>
+  <p>It deletes its own old reports and backups there, to keep only the number the owner chose.</p>
+
+  <h2>What it does not do</h2>
+  <ul>
+    <li>It does not share, sell or send this data to anybody.</li>
+    <li>It does not use Google data for advertising or for anything other than storing these reports and backups.</li>
+    <li>It does not read the owner's e-mail, contacts or other files.</li>
+  </ul>
+  <p>The use of information received from Google APIs follows the <a href="https://developers.google.com/terms/api-services-user-data-policy">Google API Services User Data Policy</a>, including its Limited Use requirements.</p>
+
+  <h2>Where the data is kept</h2>
+  <p>The sign-in key for Google is kept only on the owner's own computer that runs Channel Manager. The reports and backups are kept only in the owner's own Google Drive.</p>
+
+  <h2>How to stop it</h2>
+  <p>Press <strong>Disconnect</strong> in Channel Manager (Settings → Backups &amp; Google Drive), or remove its access at <a href="https://myaccount.google.com/permissions">myaccount.google.com/permissions</a>. The files already in Drive stay there until the owner deletes them.</p>
+
+  <footer>
+    Contact: <a href="https://github.com/Darya-Dlzar">the owner on GitHub</a> · <a href="./">Home</a>
+  </footer>
+</main>
+</body>
+</html>
